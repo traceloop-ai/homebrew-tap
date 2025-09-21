@@ -1,6 +1,6 @@
 # Traceloop Homebrew Tap
 
-This is the Homebrew tap for [Traceloop AI](https://traceloop.ai), a local-first observability platform for AI agents.
+This is the Homebrew tap for [Traceloop AI](https://traceloop-ai.dev), a local-first observability platform for AI agents.
 
 ## Installation
 
@@ -39,7 +39,7 @@ Traceloop is a local-first observability platform designed specifically for AI a
 
 ## Documentation
 
-- [Website](https://traceloop.ai)
+- [Website](https://traceloop-ai.dev)
 - [GitHub Repository](https://github.com/traceloop-ai/traceloop)
 - [Documentation](https://github.com/traceloop-ai/traceloop#readme)
 

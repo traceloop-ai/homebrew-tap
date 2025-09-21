@@ -1,6 +1,6 @@
 class Traceloop < Formula
   desc "Local-first observability platform for AI agents"
-  homepage "https://traceloop.ai"
+  homepage "https://traceloop-ai.dev"
   url "https://github.com/traceloop-ai/traceloop.git"
   head "https://github.com/traceloop-ai/traceloop.git"
   license "Apache-2.0"
